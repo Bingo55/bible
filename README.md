@@ -50,6 +50,10 @@ The repo already has the shape a `SKILL.md` skill needs, so cloning into a compa
 git clone https://github.com/Bingo55/bible.git ~/.claude/skills/bible
 ```
 
+### No git installed
+
+Use **Code → Download ZIP** on the repo page, extract it, and rename the extracted folder to `bible`. Put it in `~/.config/opencode/skills/bible` (global) or `<project>/.opencode/skills/bible` (project-local). The folder must contain `SKILL.md` at its root.
+
 OpenCode discovers all of these locations automatically: `~/.config/opencode/skills`, `~/.claude/skills`, `~/.agents/skills`, and project-level `.opencode/skills` / `.claude/skills` / `.agents/skills`. You can also add a directory explicitly with the `skills` array in `opencode.jsonc`:
 
 ```jsonc
